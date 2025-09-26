@@ -29,8 +29,8 @@ Because of these potential issues, the `_vectorized` version is provided as a st
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repository-url>
-    cd <repository-folder>
+    git clone https://github.com/Anibalrojo/python-social-network-analysis
+    cd python-social-network-analysis
     ```
 
 2.  **Create a virtual environment (recommended):**
